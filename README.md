@@ -1,5 +1,11 @@
 # DayDoc
 
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="DayDoc — Decision-first office notes — it stores decisions and treats notes as the evidence for them." width="100%">
+</p>
+<!-- visual:end -->
+
 **Decision-first office notes.** Every notes app stores notes. DayDoc stores
 decisions — and treats notes as the evidence for them.
 
